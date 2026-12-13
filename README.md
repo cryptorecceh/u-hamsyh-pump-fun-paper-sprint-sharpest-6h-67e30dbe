@@ -29,8 +29,9 @@ capped by the harness 1%-of-reserve size cap.
 While held, crossing 40 / 55 / 70 SOL reserve levels adds ladder rungs of
 7% of equity, and a position already up at least 25% on average cost may
 repeat-accumulate every 12 slots while 30-slot net flow stays positive.
-Total cost per coin is capped by an earned ceiling: 1.2 SOL base, rising
-only with profit already banked above the starting 10 SOL.
+Repeat accumulation is capped by an earned ceiling on position cost:
+1.2 SOL base, rising only with profit already banked above the starting
+10 SOL.
 
 Exits, in batch order before any buy: a shock sell of at least 3 SOL, a
 hard stop at 82% of average cost, a trailing stop at 68% of the position
